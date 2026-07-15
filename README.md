@@ -1,6 +1,6 @@
 # Learning OS 官方网站
 
-Learning OS 的独立产品展示网站，定位为面向中国大学生与知识工作者的 AI 学习效率工具和个人知识管理助手。
+Learning OS 的独立产品展示网站，定位为面向中国大学生的智能学习空间与课程知识管理系统。
 
 本仓库仅包含官网 Landing Page，与产品源码仓库 [`kongqiuran/learning-os`](https://github.com/kongqiuran/learning-os) 完全分离。
 
@@ -13,7 +13,7 @@ learning-os-web/
 ├── script.js
 ├── assets/
 │   ├── images/
-│   │   └── product-placeholder.svg
+│   │   └── .gitkeep
 │   └── logo/
 │       ├── favicon.svg
 │       └── learning-os-mark.svg
@@ -38,7 +38,7 @@ npx serve .
 
 ## 部署到 Cloudflare Pages
 
-1. 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)。
+1. 登录 [Cloudflare 控制台](https://dash.cloudflare.com/)。
 2. 进入 **Workers & Pages**，选择 **Create application** → **Pages** → **Connect to Git**。
 3. 授权 GitHub，并选择 `kongqiuran/learning-os-web` 仓库。
 4. 使用以下构建配置：
@@ -64,32 +64,16 @@ npx serve .
 
 如果域名当前不在 Cloudflare 托管，需要先在域名注册商处把名称服务器修改为 Cloudflare 提供的名称服务器，等待 DNS 生效后再绑定。
 
-## 替换产品截图
+## 页面内容
 
-将正式产品截图保存为：
-
-```text
-assets/images/product.png
-```
-
-然后在 `index.html` 的产品截图区域，把图片地址从：
-
-```html
-assets/images/product-placeholder.svg
-```
-
-修改为：
-
-```html
-assets/images/product.png
-```
+V2 官网按照学生的理解路径组织内容：学生痛点、课程学习空间解决方案、核心能力、真实使用案例、长期学习资产和体验入口。首页中的产品使用场景由 HTML 与 CSS 构成，直接呈现“资料到学习空间”的过程。
 
 ## 后续添加购买入口
 
 网站当前不包含后端。后续可选择第三方支付或商品页，在支付平台完成商品与订单配置后：
 
 1. 获得支付平台提供的商品购买链接。
-2. 将 `index.html` 中价格卡片的“获取早期体验”按钮链接替换为该购买链接。
+2. 将 `index.html` 中“创建我的学习空间”和“创建学习空间”按钮链接替换为该购买链接。
 3. 为外部购买链接添加 `target="_blank"` 和 `rel="noreferrer"`。
 4. 上线前补充服务条款、隐私政策、退款说明与联系方式。
 

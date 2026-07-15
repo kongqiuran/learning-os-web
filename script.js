@@ -58,3 +58,25 @@ if ('IntersectionObserver' in window) {
 
   observedSections.forEach((section) => navObserver.observe(section));
 }
+
+const betaButton = document.querySelector('[data-beta-action]');
+const betaFeedback = document.querySelector('.beta-feedback');
+
+betaButton?.addEventListener('click', () => {
+  betaFeedback.textContent = '体验申请通道正在接入，微信入口开放后会在这里更新。';
+  document.querySelector('.qr-placeholder')?.classList.add('highlight');
+});
+
+document.querySelectorAll('[data-dialog-open]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const dialog = document.getElementById(button.dataset.dialogOpen);
+    if (typeof dialog?.showModal === 'function') dialog.showModal();
+  });
+});
+
+document.querySelectorAll('.legal-dialog').forEach((dialog) => {
+  dialog.querySelector('[data-dialog-close]')?.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+});

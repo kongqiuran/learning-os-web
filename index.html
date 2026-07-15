@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Learning OS 是一款 AI 学习助手，帮助用户整理课程资料，生成知识体系，提高学习效率。"
+    />
+    <meta name="theme-color" content="#f7f8fc" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="Learning OS - AI学习操作系统" />
+    <meta
+      property="og:description"
+      content="整理课程资料，生成知识体系，让每一次复习都更有方向。"
+    />
+    <meta property="og:url" content="https://learning-os.cn/" />
+    <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Learning OS - AI学习操作系统</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header" id="home">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Learning OS 首页">
+          <img src="assets/logo/learning-os-mark.svg" alt="" width="36" height="36" />
+          <span>Learning OS</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          aria-label="打开导航菜单"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-nav" id="main-navigation" aria-label="主导航">
+          <a href="#home">首页</a>
+          <a href="#features">功能</a>
+          <a href="#workflow">使用流程</a>
+          <a href="#pricing">价格</a>
+          <a href="#contact">联系我们</a>
+        </nav>
+        <a class="header-cta" href="#pricing">立即体验</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow"><span></span> 为你的资料而生的 AI 学习工具</div>
+            <h1 id="hero-title">
+              Learning OS
+              <span>你的 AI 学习操作系统</span>
+            </h1>
+            <p class="hero-lead">
+              上传课程资料，AI 自动帮你整理知识体系，<br />让学习更加高效。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#pricing">
+                立即体验
+                <span aria-hidden="true">→</span>
+              </a>
+              <a
+                class="button button-secondary"
+                href="https://github.com/kongqiuran/learning-os/releases"
+                target="_blank"
+                rel="noreferrer"
+              >
+                下载产品
+              </a>
+            </div>
+            <div class="trust-row" aria-label="产品特点">
+              <span><i>✓</i> 本地运行</span>
+              <span><i>✓</i> 自有模型</span>
+              <span><i>✓</i> 资料可控</span>
+            </div>
+          </div>
+
+          <div class="hero-product reveal" aria-label="Learning OS 产品界面示意">
+            <div class="product-window">
+              <div class="window-bar">
+                <div class="window-brand">
+                  <img src="assets/logo/learning-os-mark.svg" alt="" width="22" height="22" />
+                  <span>Learning OS</span>
+                </div>
+                <div class="window-controls"><span></span><span></span><span></span></div>
+              </div>
+              <div class="app-layout">
+                <aside class="app-sidebar">
+                  <span class="sidebar-label">我的空间</span>
+                  <div class="sidebar-item active"><b>⌂</b> 学习总览</div>
+                  <div class="sidebar-item"><b>▤</b> 课程资料</div>
+                  <div class="sidebar-item"><b>✦</b> AI 助手</div>
+                  <div class="sidebar-item"><b>◎</b> 知识体系</div>
+                  <div class="sidebar-spacer"></div>
+                  <div class="user-chip"><span>K</span><small>我的学习空间</small></div>
+                </aside>
+                <div class="app-main">
+                  <div class="app-heading">
+                    <div><small>下午好</small><strong>今天想学习什么？</strong></div>
+                    <button type="button" tabindex="-1">+ 上传资料</button>
+                  </div>
+                  <div class="progress-card">
+                    <div class="progress-top">
+                      <span>本周学习进度</span><b>72%</b>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                    <small>你已经整理了 18 个知识点，继续保持</small>
+                  </div>
+                  <div class="dashboard-grid">
+                    <div class="course-card">
+                      <span class="card-icon violet">M</span>
+                      <strong>高等数学</strong>
+                      <small>12 份资料 · 46 个知识点</small>
+                      <div class="mini-line"><span style="width: 78%"></span></div>
+                    </div>
+                    <div class="course-card">
+                      <span class="card-icon blue">C</span>
+                      <strong>计算机网络</strong>
+                      <small>8 份资料 · 31 个知识点</small>
+                      <div class="mini-line"><span style="width: 61%"></span></div>
+                    </div>
+                    <div class="ai-card">
+                      <span class="spark">✦</span>
+                      <div><small>AI 学习助手</small><p>根据我的资料，总结这一章的核心概念</p></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-note note-one"><span>✦</span><div><b>AI 分析完成</b><small>已提取 24 个重点</small></div></div>
+            <div class="floating-note note-two"><span>✓</span><div><b>知识体系已更新</b><small>刚刚</small></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip" aria-label="产品价值">
+        <div class="container stats-grid">
+          <div><strong>更集中</strong><span>学习资料统一管理</span></div>
+          <div><strong>更清晰</strong><span>知识脉络自动梳理</span></div>
+          <div><strong>更高效</strong><span>复习重点快速定位</span></div>
+          <div><strong>更安心</strong><span>资料默认留在本地</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="eyebrow"><span></span> 核心功能</div>
+            <h2 id="features-title">从资料到知识，<br />让学习自然发生</h2>
+            <p>把整理、理解和复习串成一条清晰的学习路径。</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card feature-large reveal">
+              <div class="feature-number">01</div>
+              <div class="feature-icon icon-doc"><span></span><i></i><i></i><i></i></div>
+              <h3>智能文档分析</h3>
+              <p>支持上传课程资料，自动提取重点，减少重复整理。</p>
+              <div class="analysis-visual">
+                <div class="paper-lines"><i></i><i></i><i></i><i></i></div>
+                <span class="scan-line"></span>
+                <div class="result-pill">✦ 发现 12 个核心概念</div>
+              </div>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-number">02</div>
+              <div class="feature-icon icon-network"><i></i><i></i><i></i><span></span></div>
+              <h3>知识体系生成</h3>
+              <p>帮助用户建立课程知识结构，看清概念之间的联系。</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-number">03</div>
+              <div class="feature-icon icon-ai">✦</div>
+              <h3>AI 学习助手</h3>
+              <p>基于个人资料进行学习问答，回答始终贴近你的内容。</p>
+            </article>
+            <article class="feature-card feature-wide reveal">
+              <div>
+                <div class="feature-number">04</div>
+                <h3>复习辅助</h3>
+                <p>快速定位重点内容，让有限的复习时间更有方向。</p>
+              </div>
+              <div class="review-visual" aria-hidden="true">
+                <div><small>待复习知识点</small><strong>18</strong></div>
+                <span>今日建议复习</span>
+                <ul><li><i></i>极限的定义</li><li><i></i>连续函数性质</li><li><i></i>导数应用</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section workflow-section" id="workflow" aria-labelledby="workflow-title">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <div class="eyebrow"><span></span> 使用流程</div>
+            <h2 id="workflow-title">四步开启高效学习</h2>
+            <p>不改变你的学习习惯，只让每一步更省力。</p>
+          </div>
+          <ol class="workflow-list">
+            <li class="reveal"><div class="step-icon">⇧</div><span>Step 1</span><h3>上传学习资料</h3><p>导入你的课程文档与笔记</p></li>
+            <li class="reveal"><div class="step-icon">✦</div><span>Step 2</span><h3>AI 分析内容</h3><p>识别重点与关键概念</p></li>
+            <li class="reveal"><div class="step-icon">⌘</div><span>Step 3</span><h3>生成知识体系</h3><p>自动梳理课程知识脉络</p></li>
+            <li class="reveal"><div class="step-icon">↗</div><span>Step 4</span><h3>辅助学习</h3><p>问答、理解与重点复习</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section product-section" aria-labelledby="product-title">
+        <div class="container product-showcase">
+          <div class="product-copy reveal">
+            <div class="eyebrow"><span></span> 产品界面</div>
+            <h2 id="product-title">你的学习空间，<br />清晰且专注</h2>
+            <p>课程、资料、知识点和 AI 对话集中在一个空间，随时掌握自己的学习进度。</p>
+            <ul class="check-list">
+              <li><span>✓</span>直观的课程资料管理</li>
+              <li><span>✓</span>结构化的知识视图</li>
+              <li><span>✓</span>专注学习的简洁界面</li>
+            </ul>
+          </div>
+          <div class="screenshot-frame reveal">
+            <img
+              src="assets/images/product-placeholder.svg"
+              alt="Learning OS 产品截图占位图，可替换为正式产品截图"
+              width="1200"
+              height="760"
+              loading="lazy"
+            />
+            <p>将正式截图替换为 <code>assets/images/product.png</code> 后，在此处更新图片路径</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing-section" id="pricing" aria-labelledby="pricing-title">
+        <div class="container pricing-layout">
+          <div class="section-heading reveal">
+            <div class="eyebrow"><span></span> 简单价格</div>
+            <h2 id="pricing-title">一次购买，<br />专注个人学习</h2>
+            <p>V1 个人版面向希望高效整理知识的学习者与知识工作者。</p>
+          </div>
+          <article class="price-card reveal">
+            <div class="price-badge">早期体验</div>
+            <div class="price-top"><div><span>V1 个人版</span><small>开启你的 AI 学习空间</small></div><div class="price"><sup>¥</sup>99</div></div>
+            <ul>
+              <li><span>✓</span>一次购买</li>
+              <li><span>✓</span>本地运行</li>
+              <li><span>✓</span>支持个人学习</li>
+              <li><span>✓</span>可配置自己的 AI 模型</li>
+            </ul>
+            <a class="button button-primary price-button" href="#contact">获取早期体验</a>
+            <p class="price-note">当前为展示价格，正式购买入口即将开放</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq-section" aria-labelledby="faq-title">
+        <div class="container faq-layout">
+          <div class="section-heading reveal">
+            <div class="eyebrow"><span></span> 常见问题</div>
+            <h2 id="faq-title">你可能想了解</h2>
+            <p>还有其他问题？欢迎联系我们。</p>
+          </div>
+          <div class="faq-list reveal">
+            <details open>
+              <summary>需要安装服务器吗？<span></span></summary>
+              <p>不需要，V1 支持本地运行，无需自行搭建服务器。</p>
+            </details>
+            <details>
+              <summary>支持哪些模型？<span></span></summary>
+              <p>支持用户配置自己的 AI 模型，实际可用范围以产品内的配置说明为准。</p>
+            </details>
+            <details>
+              <summary>我的资料安全吗？<span></span></summary>
+              <p>资料默认保存在用户本地。连接 AI 模型时，数据处理方式也会受所选模型服务商条款影响。</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" id="contact" aria-labelledby="cta-title">
+        <div class="container cta-card reveal">
+          <div class="cta-orb orb-one"></div><div class="cta-orb orb-two"></div>
+          <div class="cta-copy">
+            <span class="cta-kicker">Learning OS</span>
+            <h2 id="cta-title">让知识真正为你所用</h2>
+            <p>从下一份课程资料开始，建立属于你的知识体系。</p>
+            <div class="hero-actions centered-actions">
+              <a class="button button-light" href="mailto:contact@learning-os.cn">联系我们</a>
+              <a
+                class="button button-ghost-light"
+                href="https://github.com/kongqiuran/learning-os"
+                target="_blank"
+                rel="noreferrer"
+              >了解产品</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand" href="#home">
+          <img src="assets/logo/learning-os-mark.svg" alt="" width="36" height="36" />
+          <span>Learning OS</span>
+        </a>
+        <p>AI 学习效率工具 · 个人知识管理助手</p>
+        <nav aria-label="页脚导航"><a href="#features">功能</a><a href="#workflow">流程</a><a href="#pricing">价格</a><a href="#contact">联系</a></nav>
+      </div>
+      <div class="container footer-bottom"><span>© 2026 Kongqiuran</span><span>Made for focused learning.</span></div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
